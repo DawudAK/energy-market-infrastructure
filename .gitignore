@@ -1,0 +1,10 @@
+build/
+*.o
+*.d
+*.out
+*.a
+*.so
+.vscode/
+.cache/
+.clangd/
+compile_commands.json
